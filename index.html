@@ -3,28 +3,100 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Prashant Saini | Developer</title>
+  
+  <!-- Primary SEO Meta Tags -->
+  <title>Prashant Saini (prashantsaini) | Official Website &amp; Portfolio</title>
+  <meta name="title" content="Prashant Saini (prashantsaini) | Official Website &amp; Portfolio" />
+  <meta name="description" content="Who is Prashant Saini? Prashant Saini (prashantsaini / prashanntsaini) is a passionate Web Developer, programmer, and tech builder from India creating modern web apps and APIs." />
+  <meta name="keywords" content="Prashant Saini, prashantsaini, prashanntsaini, who is Prashant Saini, Prashant Saini developer, Prashant Saini portfolio, Prashant Saini India, Prashant Saini GitHub" />
+  <meta name="author" content="Prashant Saini" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://github.io" />
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Prashant Saini (prashantsaini) - Official Portfolio" />
+  <meta property="og:description" content="Learn who Prashant Saini is, explore his web development projects, skills, and official social links." />
+  <meta property="og:url" content="https://github.io" />
+  <meta property="profile:first_name" content="Prashant" />
+  <meta property="profile:last_name" content="Saini" />
+  <meta property="profile:username" content="prashantsaini" />
+
+  <!-- Google Structured Data (Person + FAQ Schema for Top Ranking) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://github.io",
+        "name": "Prashant Saini",
+        "alternateName": ["prashantsaini", "prashanntsaini", "Prashant"],
+        "url": "https://github.io",
+        "jobTitle": "Web Developer & Tech Builder",
+        "nationality": "Indian",
+        "sameAs": [
+          "https://github.com",
+          "https://eu.org"
+        ],
+        "knowsAbout": ["Web Development", "HTML", "CSS", "JavaScript", "Node.js", "REST APIs", "WebSockets"]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Who is Prashant Saini (prashantsaini)?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prashant Saini (also known online as prashantsaini and prashanntsaini) is a young Indian web developer, programmer, and creator focused on building modern websites, real-time web applications, and cloud APIs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does Prashant Saini do?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Prashant Saini designs and develops full-stack web projects, interactive user interfaces, and backend systems using JavaScript, Node.js, and modern web technologies."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I contact Prashant Saini?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can connect with Prashant Saini through his official GitHub profile (@prashanntsaini) or via email at contact@prashantsaini.eu.org."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: #0d1117;
       color: #e6edf3;
-      line-height: 1.6;
-      padding: 24px;
+      line-height: 1.7;
+      padding: 20px;
     }
-    .container { max-width: 720px; margin: 40px auto; }
-    header { margin-bottom: 40px; }
-    h1 { font-size: 2.2rem; color: #58a6ff; margin-bottom: 8px; }
-    .tagline { color: #8b949e; font-size: 1.1rem; }
+    .container { max-width: 760px; margin: 36px auto; }
+    header { margin-bottom: 36px; }
+    h1 { font-size: 2.2rem; color: #58a6ff; margin-bottom: 6px; }
+    .subtitle { color: #8b949e; font-size: 1.05rem; }
     section { margin-bottom: 36px; }
     h2 {
-      font-size: 1.2rem;
+      font-size: 1.25rem;
       color: #f0f6fc;
       border-bottom: 1px solid #30363d;
       padding-bottom: 8px;
       margin-bottom: 16px;
     }
+    p { margin-bottom: 12px; color: #c9d1d9; }
+    strong { color: #ffffff; }
     .skills { display: flex; flex-wrap: wrap; gap: 10px; }
     .badge {
       background: #161b22;
@@ -34,74 +106,94 @@
       font-size: 0.9rem;
       color: #c9d1d9;
     }
-    .card {
+    .card, .faq-item {
       background: #161b22;
       border: 1px solid #30363d;
       border-radius: 10px;
       padding: 18px;
       margin-bottom: 14px;
     }
-    .card h3 { color: #58a6ff; font-size: 1.05rem; margin-bottom: 6px; }
-    .card p { color: #8b949e; font-size: 0.95rem; }
+    .card h3, .faq-item h3 { color: #58a6ff; font-size: 1.05rem; margin-bottom: 6px; }
+    .card p, .faq-item p { color: #8b949e; font-size: 0.95rem; margin-bottom: 0; }
     .links a {
       display: inline-block;
-      margin-right: 16px;
+      margin-right: 18px;
+      margin-bottom: 8px;
       color: #58a6ff;
       text-decoration: none;
       font-weight: 500;
     }
     .links a:hover { text-decoration: underline; }
-    footer { margin-top: 50px; color: #6e7681; font-size: 0.85rem; }
+    footer { margin-top: 48px; color: #6e7681; font-size: 0.85rem; border-top: 1px solid #21262d; padding-top: 16px; }
   </style>
 </head>
 <body>
-  <div class="container">
+  <main class="container">
     <header>
-      <h1>Hi, I'm Prashant Saini 👋</h1>
-      <p class="tagline">Full-Stack Web Developer &amp; Builder</p>
+      <h1>Prashant Saini (prashantsaini)</h1>
+      <p class="subtitle">Developer • Programmer • Tech Builder from India</p>
     </header>
 
-    <section>
-      <h2>About Me</h2>
+    <section id="who-is-prashant-saini">
+      <h2>Who is Prashant Saini?</h2>
       <p>
-        I build fast, scalable web applications, real-time APIs, and clean user interfaces.
-        Currently exploring backend architecture, cloud infrastructure, and modern JavaScript.
+        <strong>Prashant Saini</strong> (widely recognized online by the handles <strong>prashantsaini</strong> and <strong>prashanntsaini</strong>) is a young Indian developer, programmer, and digital creator. Passionate about web engineering, software development, and emerging technologies, Prashant builds clean, fast, and scalable web applications.
+      </p>
+      <p>
+        Whether you searched for <strong>Prashant</strong>, <strong>prashantsaini</strong>, or <strong>Prashant Saini developer</strong>, this is the official online hub showcasing his work, coding skills, and projects.
       </p>
     </section>
 
-    <section>
-      <h2>Skills</h2>
+    <section id="skills">
+      <h2>Skills &amp; Technologies</h2>
       <div class="skills">
-        <span class="badge">HTML &amp; CSS</span>
-        <span class="badge">JavaScript</span>
+        <span class="badge">HTML5 &amp; CSS3</span>
+        <span class="badge">JavaScript (ES6+)</span>
         <span class="badge">Node.js</span>
         <span class="badge">WebSockets</span>
         <span class="badge">REST APIs</span>
+        <span class="badge">Cloud &amp; DNS</span>
         <span class="badge">Git &amp; GitHub</span>
       </div>
     </section>
 
-    <section>
-      <h2>Projects</h2>
-      <div class="card">
-        <h3>Real-Time Web App</h3>
-        <p>Built with Node.js and WebSockets for instant low-latency communication.</p>
+    <section id="projects">
+      <h2>Featured Projects by Prashant Saini</h2>
+      <article class="card">
+        <h3>Real-Time Web Communication System</h3>
+        <p>Low-latency web application powered by Node.js and WebSockets for instant browser synchronization and automated workflows.</p>
+      </article>
+      <article class="card">
+        <h3>Personal Web Portfolio (prashanntsaini.github.io)</h3>
+        <p>Fast, responsive, and SEO-optimized personal site representing Prashant Saini across search engines.</p>
+      </article>
+    </section>
+
+    <section id="faq">
+      <h2>Frequently Asked Questions (FAQ)</h2>
+      <div class="faq-item">
+        <h3>Who is Prashant Saini?</h3>
+        <p>Prashant Saini (prashantsaini) is an Indian web developer and student creator specializing in modern web applications, backend APIs, and creative digital projects.</p>
       </div>
-      <div class="card">
-        <h3>Custom Cloud Backend</h3>
-        <p>Lightweight API architecture optimized for high speed and zero downtime.</p>
+      <div class="faq-item">
+        <h3>Where can I find prashantsaini online?</h3>
+        <p>You can find Prashant Saini on GitHub at <strong>@prashanntsaini</strong> and through his official website <strong>prashanntsaini.github.io</strong>.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What technologies does Prashant work with?</h3>
+        <p>Prashant works with HTML, CSS, JavaScript, Node.js, WebSockets, and modern cloud deployment platforms.</p>
       </div>
     </section>
 
-    <section class="links">
-      <h2>Connect</h2>
-      <a href="https://github.com" target="_blank">GitHub</a>
-      <a href="mailto:contact@prashantsaini.eu.org">Email</a>
+    <section id="contact" class="links">
+      <h2>Official Profiles &amp; Contact</h2>
+      <a href="https://github.com" target="_blank" rel="noopener">GitHub (@prashanntsaini)</a>
+      <a href="mailto:contact@prashantsaini.eu.org">Email Prashant</a>
     </section>
 
     <footer>
-      © 2026 Prashant Saini • Hosted on GitHub Pages
+      © 2026 Prashant Saini (prashantsaini) • Official Portfolio
     </footer>
-  </div>
+  </main>
 </body>
 </html>
